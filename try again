@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>lnu 的个人主页</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding-top: 50px; }
+        .profile-img { width: 150px; border-radius: 50%; margin-bottom: 20px; }
+        .resume-link { display: inline-block; margin-top: 20px; padding: 10px 20px; background-color: #007bff; color: white; text-decoration: none; border-radius: 5px; }
+    </style>
+</head>
+<body>
+
+    <h1>欢迎来到 lnu 的 GitHub 空间！</h1>
+    <p>这是我的第一个免费域名网站。</p>
+
+    <div>
+        <img src="photo.jpg" alt="我的照片" class="profile-img">
+    </div>
+
+    <div>
+        <a href="resume.pdf" class="resume-link" target="_blank">点击查看/下载我的简历</a>
+    </div>
+
+</body>
+</html>
